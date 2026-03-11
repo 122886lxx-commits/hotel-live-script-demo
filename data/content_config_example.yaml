@@ -1,0 +1,42 @@
+hotel_name: "上海外滩花间堂"
+city: "上海"
+business_positioning: "海派设计酒店，适合城市漫游"
+brand_tone: "精致、设计感、松弛"
+location:
+  district: "黄浦区"
+  area: "外滩核心片区"
+  walkable_points:
+    - "外滩沿线"
+    - "南京东路"
+    - "豫园片区"
+  transport_summary: "步行可感受江景和老建筑氛围"
+experience_points:
+  - "房间整体偏精致，不是浮夸路线"
+  - "公共区域更容易出片"
+  - "更有城市度假的松弛感"
+  - "能感受到一点海派城市漫游和外滩老建筑的时间感"
+package_info:
+  price_text: "2晚999元"
+  value_judgement: "对比常规日历房更划算"
+  benefits:
+    - "双人早餐"
+    - "首轮迷你吧"
+    - "延迟退房"
+urgency:
+  level: "medium"
+  reason: "周末热门日期库存通常更紧"
+  suggested_action: "适合提前锁房"
+audience:
+  - "情侣周末度假"
+  - "第一次来上海打卡外滩的人"
+  - "喜欢城市氛围感住宿的人"
+output_controls:
+  duration: "60秒"
+  channel: "直播口播"
+  goal: "成交"
+  style_intensity: "medium"
+must_not_say:
+  - "不要说成顶奢"
+  - "不要虚构江景房全覆盖"
+  - "不要虚构免费升级"
+  - "不要编造未提供的设施或权益"

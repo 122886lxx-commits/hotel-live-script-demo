@@ -1,0 +1,183 @@
+[
+  {
+    "name": "上海外滩花间堂",
+    "aliases": ["外滩花间堂", "上海花间堂"],
+    "city": "上海",
+    "business_positioning": "海派设计酒店，适合城市漫游",
+    "brand_tone": "精致、设计感、松弛",
+    "location": {
+      "district": "黄浦区",
+      "area": "外滩核心片区",
+      "walkable_points": ["外滩沿线", "南京东路", "豫园片区"],
+      "transport_summary": "步行可感受江景和老建筑氛围"
+    },
+    "experience_points": [
+      "房间整体偏精致，不是浮夸路线",
+      "公共区域更容易出片",
+      "更有城市度假的松弛感",
+      "能感受到一点海派城市漫游和外滩老建筑的时间感"
+    ],
+    "package_info": {
+      "price_text": "2晚999元",
+      "value_judgement": "对比常规日历房更划算",
+      "benefits": ["双人早餐", "首轮迷你吧", "延迟退房"]
+    },
+    "urgency": {
+      "level": "medium",
+      "reason": "周末热门日期库存通常更紧",
+      "suggested_action": "适合提前锁房"
+    },
+    "audience": ["情侣周末度假", "第一次来上海打卡外滩的人", "喜欢城市氛围感住宿的人"],
+    "must_not_say": ["不要说成顶奢", "不要虚构江景房全覆盖", "不要虚构免费升级", "不要编造未提供的设施或权益"]
+  },
+  {
+    "name": "北京望京凯悦酒店",
+    "aliases": ["望京凯悦", "北京望京凯悦"],
+    "city": "北京",
+    "business_positioning": "商务和城市休闲兼顾的国际品牌酒店",
+    "brand_tone": "现代、稳重、国际化",
+    "location": {
+      "district": "朝阳区",
+      "area": "望京商圈",
+      "walkable_points": ["望京SOHO", "合生麒麟新天地", "地铁14号线望京南站"],
+      "transport_summary": "在望京核心商务区，通勤和吃喝都方便"
+    },
+    "experience_points": [
+      "大堂空间开阔，整体调性偏现代",
+      "客房舒适度在线，商务和周末住都不违和",
+      "餐饮和休闲配套完整，省去换场折腾"
+    ],
+    "package_info": {
+      "price_text": "2晚1199元",
+      "value_judgement": "在北京同片区国际品牌里价格比较顺",
+      "benefits": ["双人早餐", "行政酒廊体验券", "延迟退房"]
+    },
+    "urgency": {
+      "level": "medium",
+      "reason": "会展和节假日时段房量波动快",
+      "suggested_action": "有出行计划建议先锁日期"
+    },
+    "audience": ["北京商务出差人群", "周末短住放松的人", "偏爱国际品牌稳定服务的人"],
+    "must_not_say": ["不要夸成超奢华地标", "不要虚构免费机场接送", "不要虚构套房自动升级", "不要编造未提供的权益"]
+  },
+  {
+    "name": "上海外滩英迪格酒店",
+    "aliases": ["外滩英迪格", "上海英迪格外滩"],
+    "city": "上海",
+    "business_positioning": "设计感强的城市地标型酒店",
+    "brand_tone": "潮流、艺术、城市感",
+    "location": {
+      "district": "黄浦区",
+      "area": "外滩与十六铺片区",
+      "walkable_points": ["外滩步道", "城隍庙商圈", "十六铺码头"],
+      "transport_summary": "外滩边上的城市视野和游览动线都很顺"
+    },
+    "experience_points": [
+      "空间设计辨识度高，拍照效果很稳",
+      "公共区和餐饮区有明显城市文化元素",
+      "适合想住出一点上海味道的人"
+    ],
+    "package_info": {
+      "price_text": "2晚1399元",
+      "value_judgement": "在外滩地段的同级选择里更看重设计和视野组合",
+      "benefits": ["双人早餐", "欢迎饮品", "延迟退房"]
+    },
+    "urgency": {
+      "level": "high",
+      "reason": "周末和节庆时段热门房型经常先满",
+      "suggested_action": "喜欢的日期尽量提前订"
+    },
+    "audience": ["情侣纪念日入住", "首次外滩深度体验人群", "喜欢设计感酒店的人"],
+    "must_not_say": ["不要说全房型江景", "不要虚构24小时免费下午茶", "不要夸成唯一选择", "不要编造未提供设施"]
+  },
+  {
+    "name": "杭州西溪喜来登度假大酒店",
+    "aliases": ["西溪喜来登", "杭州西溪喜来登"],
+    "city": "杭州",
+    "business_positioning": "城市近郊型生态度假酒店",
+    "brand_tone": "自然、舒展、亲子友好",
+    "location": {
+      "district": "余杭区",
+      "area": "西溪湿地周边",
+      "walkable_points": ["西溪湿地入口", "周边步道", "休闲餐饮区"],
+      "transport_summary": "靠近西溪生态带，节奏慢、环境安静"
+    },
+    "experience_points": [
+      "整体空间感开阔，度假感明显",
+      "亲子和家庭客群住起来更省心",
+      "适合把放松和轻游玩放在一起安排"
+    ],
+    "package_info": {
+      "price_text": "2晚1299元",
+      "value_judgement": "节假日同类型度假酒店里组合权益更实用",
+      "benefits": ["双人早餐", "亲子活动体验", "延迟退房"]
+    },
+    "urgency": {
+      "level": "medium",
+      "reason": "亲子旺季和节假日库存会紧",
+      "suggested_action": "提前锁定周末和节假日档期"
+    },
+    "audience": ["亲子家庭", "杭州周边周末度假人群", "想在城市边缘慢下来的人"],
+    "must_not_say": ["不要说西湖边", "不要夸成全网最低价", "不要虚构无限次乐园权益", "不要编造未提供服务"]
+  },
+  {
+    "name": "三亚海棠湾君悦酒店",
+    "aliases": ["海棠湾君悦", "三亚君悦"],
+    "city": "三亚",
+    "business_positioning": "海岛度假型高端酒店，强调度假完整体验",
+    "brand_tone": "度假感、开阔、品质稳定",
+    "location": {
+      "district": "海棠区",
+      "area": "海棠湾度假带",
+      "walkable_points": ["海棠湾海滩", "酒店园区步道", "周边度假商业点"],
+      "transport_summary": "在海棠湾核心度假带，度假节奏集中"
+    },
+    "experience_points": [
+      "园区和公共区域完整，度假氛围很足",
+      "适合家庭和情侣的中长住",
+      "海岛假期里省心度更高"
+    ],
+    "package_info": {
+      "price_text": "2晚1799元",
+      "value_judgement": "三亚旺季里这类组合更看重完整度",
+      "benefits": ["双人早餐", "欢迎果盘", "延迟退房"]
+    },
+    "urgency": {
+      "level": "high",
+      "reason": "寒暑假和黄金周房量消耗快",
+      "suggested_action": "确定行程后尽快锁房"
+    },
+    "audience": ["海岛度假家庭", "情侣度假人群", "偏爱高端稳定服务的人"],
+    "must_not_say": ["不要说全房型海景", "不要虚构免费接送机", "不要夸成闭眼冲", "不要编造未提供权益"]
+  },
+  {
+    "name": "苏州托尼洛兰博基尼书苑酒店",
+    "aliases": ["苏州书苑酒店", "兰博基尼书苑"],
+    "city": "苏州",
+    "business_positioning": "新中式调性的城市文化度假酒店",
+    "brand_tone": "园林、新中式、文化感",
+    "location": {
+      "district": "姑苏区",
+      "area": "古城园林游览带",
+      "walkable_points": ["古城街巷", "园林景点", "特色餐饮街区"],
+      "transport_summary": "古城核心动线方便，逛园林和住店节奏可连起来"
+    },
+    "experience_points": [
+      "空间有明显苏式美学元素",
+      "比普通民宿更完整，住感更稳定",
+      "适合短途放松和文化漫游"
+    ],
+    "package_info": {
+      "price_text": "",
+      "value_judgement": "",
+      "benefits": []
+    },
+    "urgency": {
+      "level": "low",
+      "reason": "",
+      "suggested_action": ""
+    },
+    "audience": ["情侣短途出行", "喜欢文化氛围的人", "偏好新中式住感的人"],
+    "must_not_say": ["不要夸成顶奢", "不要虚构景区专属通道", "不要虚构免费升级", "不要编造未提供的设施或权益"]
+  }
+]

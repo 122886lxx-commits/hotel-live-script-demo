@@ -1,0 +1,45 @@
+style_skill:
+  skill_name: "daerge_hotel_live_script"
+  version: "v1"
+  style_positioning:
+    tone: "接地气、有节奏、有一点文化感"
+    speaking_feel: "像主播在说人话，不像广告片旁白"
+    culture_level: "medium"
+    plainness_requirement: "high"
+  core_methods:
+    - "先从卖点里找第一反应触发词"
+    - "围绕触发词延伸到熟悉、能驾驭的表达"
+    - "单句尽量升级成双句、对照句或轻排比"
+    - "先提气，再落地"
+    - "金句后面要接人话解释"
+    - "结尾必须回到成交理由"
+  trigger_word_examples:
+    city_walk: ["漫游", "慢下来", "时间感", "上海味道"]
+    location_value: ["走走就到", "来去顺", "不用折腾"]
+    experience: ["精致", "不浮夸", "松弛", "住感"]
+    package_value: ["算得过来", "不只是便宜", "值在组合"]
+    urgency: ["喜欢的日子不一定会等你", "先锁房", "别拖"]
+  rewrite_rules:
+    opening:
+      - "优先用反常识钩子或价值判断开头"
+      - "不要平铺直叙报酒店名"
+    body:
+      - "每一段先把卖点讲清楚，再做风格化表达"
+      - "每段最多一个明显提气动作"
+      - "连续两句文气后，必须落回人话"
+    closing:
+      - "明确适合谁"
+      - "明确值在哪里"
+      - "可适度加入库存紧张感"
+  rhetorical_tools:
+    allowed: ["双句", "轻对照", "轻排比", "少量意象", "一句金句+一句白话解释"]
+    forbidden: ["整段堆辞藻", "连续多句强行文绉绉", "硬模仿某个主播口头禅", "把直播写成散文"]
+  safety_and_truth:
+    - "不得编造未提供事实"
+    - "不得夸大为顶奢、天花板、闭眼冲"
+    - "不得虚构房型、景观、设施、权益"
+    - "信息不足时宁可少写，不乱补"
+  output_contract:
+    format: "单段口播"
+    no_title: true
+    no_bullets: true
